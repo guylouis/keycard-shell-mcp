@@ -307,7 +307,11 @@ cannot, it shows as hex.
 ### Always shown
 
 Signer, destination, chain, amount and fee. The chain is named when its id is in the registry.
-That covers roughly 2,700 chains, from [chainid.network](https://chainid.network/chains.json).
+The registry holds only the chains that carry at least one token from the token list below:
+24 chains in database `20260915`, including Ethereum, Sepolia, Base, Arbitrum One, OP and
+Polygon. Their names and tickers come from
+[chainid.network](https://chainid.network/chains.json). Any other chain still signs, but the
+Shell shows its numeric id, and `???` as the unit for amount and fee.
 
 ### Token transfers
 
@@ -373,7 +377,7 @@ Nothing here is a claim you have to take on trust:
 |---|---|
 | ABIs | [`keycard-tech/eth-abi-repo`](https://github.com/keycard-tech/eth-abi-repo), its own public repo, released and versioned |
 | Tokens | [tokens.uniswap.org](https://tokens.uniswap.org/) |
-| Chains | [chainid.network](https://chainid.network/chains.json) |
+| Chains | [chainid.network](https://chainid.network/chains.json), filtered to the chains that carry a listed token |
 
 Every published database version is listed at
 [shell.keycard.tech/update/db-version-history](https://shell.keycard.tech/update/db-version-history),
